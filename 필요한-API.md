@@ -14,7 +14,8 @@
 - 아래와 같은 데이터를 서버로 보내고 해당 내용이 DB에 저장이 되어야함.<br/>
 - 이메일, 이름, 휴대폰 번호, 우편번호, 주소, 생년월일, 성별, 추천인, 약관 동의 유무 총 3개<br/>
 
-<img width="444" alt="스크린샷 2022-09-02 오후 8 19 02" src="https://user-images.githubusercontent.com/103481518/188129097-49e7f82b-c7c0-4f28-94f7-b6c4cf0f8605.png">
+<img width="437" alt="스크린샷 2022-09-02 오후 9 39 02" src="https://user-images.githubusercontent.com/103481518/188146472-e9b10844-b50d-4385-b882-3690fa5cfaae.png">
+
 
 ***
 
