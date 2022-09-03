@@ -1,6 +1,7 @@
 # 회의록
 
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.08.31">22.08.31</a></li>
+<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.03">22.09.03</a></li>
 
 # Documents
 
