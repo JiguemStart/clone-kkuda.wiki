@@ -3,7 +3,7 @@
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.08.31">22.08.31</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.03">22.09.03</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.06">22.09.06</a></li>
-<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.26">22.09.06</a></li>
+<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.26-(%EC%9B%94)">22.09.26</a></li>
 
 # Documents
 
