@@ -2,6 +2,7 @@
 
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/%EA%B8%B0%EB%8A%A5%EC%84%A4%EB%AA%85">상세 기능 설명</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/%ED%95%84%EC%9A%94%ED%95%9C-API">필요한 API</a></li>
+<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/ERD">ERD</a></li>
 
 # Frontend
 
