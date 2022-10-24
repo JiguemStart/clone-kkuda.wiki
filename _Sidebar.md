@@ -1,10 +1,11 @@
 # Backend
 
+<li><a href="">상세 기능 설명</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/%ED%95%84%EC%9A%94%ED%95%9C-API">필요한 API</a></li>
 
 # Frontend
 
-<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/%ED%95%84%EC%9A%94%ED%95%9C-API">필요한 API</a></li>
+
 
 # 회의록
 
