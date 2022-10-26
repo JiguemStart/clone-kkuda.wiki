@@ -16,3 +16,4 @@
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.06">3차 회의</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.26-(%EC%9B%94)">4차 회의</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.27-(%ED%99%94)">5차 회의</a></li>
+<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/%EB%A7%88%EB%AC%B4%EB%A6%AC-%ED%9A%8C%EA%B3%A0..">마무리 회고</a></li>
