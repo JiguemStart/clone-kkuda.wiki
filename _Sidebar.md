@@ -6,7 +6,7 @@
 
 # Frontend
 
-<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81">리펙토링</a></li>
+<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/%EB%A6%AC%ED%8E%99%ED%86%A0%EB%A7%81">리펙토링</a></li>
 
 
 # 회의록
