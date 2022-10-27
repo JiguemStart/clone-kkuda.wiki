@@ -11,7 +11,7 @@
 
 # 회의록
 
-<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.08.31">1차 회의</a></li>
+<li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/1%EC%B0%A8%ED%9A%8C%EC%9D%98">1차 회의</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.03">2차 회의</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.06">3차 회의</a></li>
 <li><a href="https://github.com/JiguemStart/clone-kkuda/wiki/22.09.26-(%EC%9B%94)">4차 회의</a></li>
